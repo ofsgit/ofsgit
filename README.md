@@ -50,9 +50,9 @@ A project focused on developing an operating system and software platform for ho
 
 | Project | Description | Status |
 |:---|:---|:---:|
-| [**OpenHotel-OS**](https://github.com/ofsgit/OpenHotel-OS) | Hotel-focused operating system project | 🟡 Ongoing |
+| [**OpenHotel-OS**](https://github.com/ofsgit/OpenHotel-OS) | Hotel-focused operating system project | 🟡 Ongoing/Current |
 | [**OnviVV NVR**](https://github.com/ofsgit/OnviVV-NVR) | Network video recorder project | 🔧 Development |
-| [**BootLauncher**](https://github.com/ofsgit/BootLauncher) | Android launcher and kiosk implementation | ✅ Released |
+| [**BootLauncher**](https://github.com/ofsgit/BootLauncher) | Android launcher and kiosk implementation | ✅ Completed |
 | [**PacTool**](https://github.com/ofsgit/PacTool) | Utility project | ✅ Completed |
 
 More projects, experiments, and research can be found in my repositories.
@@ -71,7 +71,7 @@ More projects, experiments, and research can be found in my repositories.
 
 ### ⚙️ My Philosophy
 
-- **Build it, don't just imagine it.**
+- **Create • Experiment • Explore**
 - Experiment with both hardware and software.
 - Prefer practical implementations over unnecessary complexity.
 - Learn from failures and improve continuously.
