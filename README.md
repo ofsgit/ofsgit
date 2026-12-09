@@ -91,7 +91,7 @@ More projects, experiments, and research can be found in my repositories.
 ### 🌐 Find Me
 
 <p align="center">
-  <a href="https://github.com/ofsgit">
+  <a href="https://github.com/ofsgit?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Repositories-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
